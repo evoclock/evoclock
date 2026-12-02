@@ -76,6 +76,14 @@ reproducibility of academic-publication pipelines, and the infrastructure that m
 
 A live feed of what is actually in progress.
 
+- We are submitting work for publication on which day-night comparisons can be made across seven Mouse Phenome Database projects, and what the comparable ones show. I used Hillstar to coordinate evidence retrieval and model-assisted extraction in the original curation. Hillstar is on Zenodo: https://doi.org/10.5281/zenodo.22862429
+
+- **[The right data beats more data (duh!)](https://evoclock.github.io/fieldnotes/articles/the-right-data-beats-more-data.html)**<br>
+  <sub>On the bitter lesson, scaling, and data quality in biology · 2 December 2026</sub><br>
+  A short fieldnotes piece on why adding more data and more FLOPs is the wrong reflex for biology, and why the quality of the data matters more than the quantity.
+
+- I am building evals for traces, skills and tool usage, to see how Pi and different models invoke pi-poteto-mode and my other packages in my own sessions.
+
 - **[Is fast decoding the be all and end all?](https://evoclock.github.io/fieldnotes/articles/is-fast-decoding-the-be-all-and-end-all.html)**<br>
   <sub>GLM-5.3-Flash serving · 9 October 2026</sub><br>
   Four serving recipes for GLM-5.3-Flash on two DGX Sparks: TensorFold EXL3 with fc5:0.3, fnc7:0.3 and MTP drafting, and SparkGLM NVFP4. The recipe that answers fastest is not the one that generates fastest, and none of the four escapes the constraints that matter for real agent work. The explorable benchmark report is embedded in the entry.
@@ -141,11 +149,15 @@ Harnesses, gates, sandboxes, orchestration, and the products built on them.
 </details>
 
 <details>
-<summary><strong>Models</strong> (6)</summary>
+<summary><strong>Models</strong> (7)</summary>
 
 Adapting models to a job, and serving them on hardware I own.
 
 <img src="assets/Shibuichi-origami-removebg-preview.png" alt="" width="58" align="right">
+
+- **[The right data beats more data (duh!)](https://evoclock.github.io/fieldnotes/articles/the-right-data-beats-more-data.html)**<br>
+  <sub>On the bitter lesson, scaling, and data quality in biology · 2 December 2026</sub><br>
+  A short fieldnotes piece on why adding more data and more FLOPs is the wrong reflex for biology, and why the quality of the data matters more than the quantity.
 
 - **[Is fast decoding the be all and end all?](https://evoclock.github.io/fieldnotes/articles/is-fast-decoding-the-be-all-and-end-all.html)**  
   <sub>GLM-5.3-Flash serving · 9 October 2026</sub>  
@@ -223,11 +235,15 @@ Designing a study, running it, and reporting what it did and did not show.
 </details>
 
 <details>
-<summary><strong>Computational biology</strong> (1)</summary>
+<summary><strong>Computational biology</strong> (2)</summary>
 
 Circadian genomics, phenome classification, and disease modelling.
 
 <img src="assets/Yamagane-origami-removebg-preview.png" alt="" width="58" align="right">
+
+- **[The right data beats more data (duh!)](https://evoclock.github.io/fieldnotes/articles/the-right-data-beats-more-data.html)**<br>
+  <sub>On the bitter lesson, scaling, and data quality in biology · 2 December 2026</sub><br>
+  A short fieldnotes piece on why adding more data and more FLOPs is the wrong reflex for biology, and why the quality of the data matters more than the quantity.
 
 - **[Circadian ChIP-seq reproducibility audit](https://evoclock.github.io/fieldnotes/compbio/circadian-chipseq-audit.html)**  
   <sub>Reproducibility audit · 9 August 2026</sub>  
