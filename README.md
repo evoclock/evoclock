@@ -76,9 +76,7 @@ reproducibility of academic-publication pipelines, and the infrastructure that m
 
 A live feed of what is actually in progress.
 
-- **[Is fast decoding the be all and end all?](https://evoclock.github.io/fieldnotes/articles/is-fast-decoding-the-be-all-and-end-all.html)**<br>
-  <sub>GLM-5.3-Flash serving · 9 October 2026</sub><br>
-  Four serving recipes for GLM-5.3-Flash on two DGX Sparks: TensorFold EXL3 with fc5:0.3, fnc7:0.3 and MTP drafting, and SparkGLM NVFP4. The recipe that answers fastest is not the one that generates fastest, and none of the four escapes the constraints that matter for real agent work. The explorable benchmark report is embedded in the entry.
+- **Submitting for publication.** Laboratory mouse strains measured in the same study differ in the magnitude of their light-dark behavioural contrast, especially locomotor activity. Strain type explained about half of the variance, which for a heavily inbred group of strains, opens some interesting questions. Unfortunately, comparing effects across projects is harder, because of differences in the way different groups perform similar experiments. I also used [Hillstar](https://github.com/evoclock/hillstar-orchestrator), my agentic orchestration tool to coordinate evidence retrieval, model-assisted extraction, curation, and orchestration of the full pipeline ([Zenodo](https://doi.org/10.5281/zenodo.22862429)).
 
 - **A single source for all the tools I have been building.** Vogelkop has enabled me to produce the entirety of my PhD doctoral thesis work, and right now it is helping me build Tessellate to test a different kind of application, building products of a different type (not academic publications), and helping me debug along the way. In parallel I have been doing a little bit of frontend work, you will have noticed my banner has changed from a static De Jong attractor to an animated De Jong transitioning through to a Clifford, Thomas, and Aizawa attractors, that was, I am glad to say no Opus 5.5 one-shot prompting, it was built from the actual strange attractor formuli and then figuring out how to transition between them via some creative problem solving (12 attractors in total), additionally, while the initial rendering was done with Opus 5.5 half of the work was done with a local serve of GLM-5.3-Flash! Local AI ftw right?
 
@@ -141,11 +139,15 @@ Harnesses, gates, sandboxes, orchestration, and the products built on them.
 </details>
 
 <details>
-<summary><strong>Models</strong> (6)</summary>
+<summary><strong>Models</strong> (7)</summary>
 
 Adapting models to a job, and serving them on hardware I own.
 
 <img src="assets/Shibuichi-origami-removebg-preview.png" alt="" width="58" align="right">
+
+- **[The right data beats more data (duh!)](https://evoclock.github.io/fieldnotes/articles/the-right-data-beats-more-data.html)**<br>
+  <sub>On the bitter lesson, scaling, and data quality in biology · 2 December 2026</sub><br>
+  A short fieldnotes piece on why adding more data and more FLOPs is the wrong reflex for biology, and why the quality of the data matters more than the quantity.
 
 - **[Is fast decoding the be all and end all?](https://evoclock.github.io/fieldnotes/articles/is-fast-decoding-the-be-all-and-end-all.html)**  
   <sub>GLM-5.3-Flash serving · 9 October 2026</sub>  
@@ -223,11 +225,15 @@ Designing a study, running it, and reporting what it did and did not show.
 </details>
 
 <details>
-<summary><strong>Computational biology</strong> (1)</summary>
+<summary><strong>Computational biology</strong> (2)</summary>
 
 Circadian genomics, phenome classification, and disease modelling.
 
 <img src="assets/Yamagane-origami-removebg-preview.png" alt="" width="58" align="right">
+
+- **[The right data beats more data (duh!)](https://evoclock.github.io/fieldnotes/articles/the-right-data-beats-more-data.html)**<br>
+  <sub>On the bitter lesson, scaling, and data quality in biology · 2 December 2026</sub><br>
+  A short fieldnotes piece on why adding more data and more FLOPs is the wrong reflex for biology, and why the quality of the data matters more than the quantity.
 
 - **[Circadian ChIP-seq reproducibility audit](https://evoclock.github.io/fieldnotes/compbio/circadian-chipseq-audit.html)**  
   <sub>Reproducibility audit · 9 August 2026</sub>  
