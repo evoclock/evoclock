@@ -76,7 +76,7 @@ reproducibility of academic-publication pipelines, and the infrastructure that m
 
 A live feed of what is actually in progress.
 
-- **Submitting for publication.** Laboratory mouse strains measured in the same study differ in the magnitude of their light-dark behavioural contrast, especially locomotor activity. Strain type explained about half of the variance, which for a heavily inbred group of strains, opens some interesting questions. Unfortunately, comparing effects across projects is harder, because of differences in the way different groups perform similar experiments. I also used [Hillstar](https://github.com/evoclock/hillstar-orchestrator), my agentic orchestration tool to coordinate evidence retrieval, model-assisted extraction, curation, and orchestration of the full pipeline ([Zenodo](https://doi.org/10.5281/zenodo.22862429)).
+- **Submitting for publication.** Laboratory mouse strains measured within the same study differ in how strongly their behaviour changes between light and dark, especially in locomotor activity. Strain alone explained about half of that variation, which opens some interesting questions for such a heavily inbred group. Comparing effects across projects is harder, because different groups run similar experiments in different ways. The full analysis, from evidence retrieval and model-assisted extraction through curation, statistics and reporting, ran on [Hillstar](https://github.com/evoclock/hillstar-orchestrator), my agentic orchestration tool ([Zenodo](https://doi.org/10.5281/zenodo.22862429)).
 
 - **[The right data beats more data (duh!)](https://evoclock.github.io/fieldnotes/articles/the-right-data-beats-more-data.html).** A short fieldnotes post on the bitter lesson, scaling, and data quality in biology.
 
